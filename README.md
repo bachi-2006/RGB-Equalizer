@@ -2,7 +2,7 @@
 
 Ever looked at your keyboard and thought, *"You're nice, but you don't dance enough"*? 
 
-Welcome to **RGB-Equalizer**! This project hijacks your MSI laptop's keyboard backlighting (specifically the MysticLight MS-1565 controller) and turns it into a live, pulsing, real-time audio visualizer. 
+Welcome to **RGB-Equalizer**! This project hijacks your laptop's keyboard backlighting (specifically the MysticLight MS-1565 controller) and turns it into a live, pulsing, real-time audio visualizer. 
 
 If music plays on your computer, your keyboard beats to it. If there's bass, the left side goes red. If there's treble, the right side screams blue. It’s a literal nightclub at your fingertips. 🎛️✨
 
